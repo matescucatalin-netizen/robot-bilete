@@ -49,7 +49,7 @@
     "time": "26.12 14:30",
     "pick": "Sub 3.5",
     "prob": 0.723,
-    "status": "pending"
+    "status": "win"
    },
    {
     "id": "560710",
@@ -112,7 +112,7 @@
     "time": "26.12 14:30",
     "pick": "Sub 3.5",
     "prob": 0.723,
-    "status": "pending"
+    "status": "win"
    }
   ]
  },
@@ -240,7 +240,7 @@
     "time": "26.12 14:30",
     "pick": "Sub 3.5",
     "prob": 0.723,
-    "status": "pending"
+    "status": "win"
    }
   ]
  },
