@@ -1,263 +1,263 @@
 [
-  {
-    "id": "rb_2026-12-26_Auto #1",
-    "date": "2026-12-26",
-    "kind": "Auto #1",
-    "stake": 100,
-    "odds": 1.57,
-    "status": "pending",
-    "profit": 0,
-    "legs": [
-      {
-        "match": "Ipswich Town vs Brentford",
-        "pick": "X2",
-        "odds": 1.25,
-        "prob": 0.801,
-        "hour": "17:00",
-        "sport": "soccer_epl",
-        "status": "pending"
-      },
-      {
-        "match": "Everton vs Sunderland",
-        "pick": "1X",
-        "odds": 1.26,
-        "prob": 0.792,
-        "hour": "17:00",
-        "sport": "soccer_epl",
-        "status": "pending"
-      }
-    ]
-  },
-  {
-    "id": "rb_2026-12-26_Auto #2",
-    "date": "2026-12-26",
-    "kind": "Auto #2",
-    "stake": 100,
-    "odds": 1.65,
-    "status": "pending",
-    "profit": 0,
-    "legs": [
-      {
-        "match": "Hull City vs Liverpool",
-        "pick": "12",
-        "odds": 1.27,
-        "prob": 0.789,
-        "hour": "19:30",
-        "sport": "soccer_epl",
-        "status": "pending"
-      },
-      {
-        "match": "Fulham vs Brighton and Hove Albion",
-        "pick": "X2",
-        "odds": 1.3,
-        "prob": 0.767,
-        "hour": "17:00",
-        "sport": "soccer_epl",
-        "status": "pending"
-      }
-    ]
-  },
-  {
-    "id": "rb_2026-12-26_Auto #3",
-    "date": "2026-12-26",
-    "kind": "Auto #3",
-    "stake": 100,
-    "odds": 1.79,
-    "status": "pending",
-    "profit": 0,
-    "legs": [
-      {
-        "match": "Newcastle United vs Manchester City",
-        "pick": "12",
-        "odds": 1.31,
-        "prob": 0.764,
-        "hour": "22:00",
-        "sport": "soccer_epl",
-        "status": "pending"
-      },
-      {
-        "match": "Tottenham Hotspur vs Bournemouth",
-        "pick": "12",
-        "odds": 1.37,
-        "prob": 0.729,
-        "hour": "17:00",
-        "sport": "soccer_epl",
-        "status": "pending"
-      }
-    ]
-  },
-  {
-    "id": "rb_2026-12-26_Auto #4",
-    "date": "2026-12-26",
-    "kind": "Auto #4",
-    "stake": 100,
-    "odds": 1.57,
-    "status": "pending",
-    "profit": 0,
-    "legs": [
-      {
-        "match": "Ipswich Town vs Brentford",
-        "pick": "X2",
-        "odds": 1.25,
-        "prob": 0.801,
-        "hour": "17:00",
-        "sport": "soccer_epl",
-        "status": "pending"
-      },
-      {
-        "match": "Everton vs Sunderland",
-        "pick": "1X",
-        "odds": 1.26,
-        "prob": 0.792,
-        "hour": "17:00",
-        "sport": "soccer_epl",
-        "status": "pending"
-      }
-    ]
-  },
-  {
-    "id": "rb_2026-12-26_Auto #5",
-    "date": "2026-12-26",
-    "kind": "Auto #5",
-    "stake": 100,
-    "odds": 1.57,
-    "status": "pending",
-    "profit": 0,
-    "legs": [
-      {
-        "match": "Ipswich Town vs Brentford",
-        "pick": "X2",
-        "odds": 1.25,
-        "prob": 0.801,
-        "hour": "17:00",
-        "sport": "soccer_epl",
-        "status": "pending"
-      },
-      {
-        "match": "Everton vs Sunderland",
-        "pick": "1X",
-        "odds": 1.26,
-        "prob": 0.792,
-        "hour": "17:00",
-        "sport": "soccer_epl",
-        "status": "pending"
-      }
-    ]
-  },
-  {
-    "id": "rb_2026-12-27_Auto #1",
-    "date": "2026-12-27",
-    "kind": "Auto #1",
-    "stake": 100,
-    "odds": 1.68,
-    "status": "pending",
-    "profit": 0,
-    "legs": [
-      {
-        "match": "Coventry City vs Chelsea",
-        "pick": "X2",
-        "odds": 1.25,
-        "prob": 0.8,
-        "hour": "16:00",
-        "sport": "soccer_epl",
-        "status": "pending"
-      },
-      {
-        "match": "Manchester United vs Nottingham Forest",
-        "pick": "12",
-        "odds": 1.34,
-        "prob": 0.745,
-        "hour": "18:30",
-        "sport": "soccer_epl",
-        "status": "pending"
-      }
-    ]
-  },
-  {
-    "id": "rb_2026-12-27_Auto #2",
-    "date": "2026-12-27",
-    "kind": "Auto #2",
-    "stake": 100,
-    "odds": 1.68,
-    "status": "pending",
-    "profit": 0,
-    "legs": [
-      {
-        "match": "Coventry City vs Chelsea",
-        "pick": "X2",
-        "odds": 1.25,
-        "prob": 0.8,
-        "hour": "16:00",
-        "sport": "soccer_epl",
-        "status": "pending"
-      },
-      {
-        "match": "Manchester United vs Nottingham Forest",
-        "pick": "12",
-        "odds": 1.34,
-        "prob": 0.745,
-        "hour": "18:30",
-        "sport": "soccer_epl",
-        "status": "pending"
-      }
-    ]
-  },
-  {
-    "id": "rb_2026-12-29_Auto #1",
-    "date": "2026-12-29",
-    "kind": "Auto #1",
-    "stake": 100,
-    "odds": 1.7,
-    "status": "pending",
-    "profit": 0,
-    "legs": [
-      {
-        "match": "Everton vs Manchester City",
-        "pick": "12",
-        "odds": 1.3,
-        "prob": 0.772,
-        "hour": "22:15",
-        "sport": "soccer_epl",
-        "status": "pending"
-      },
-      {
-        "match": "Tottenham Hotspur vs Brighton and Hove Albion",
-        "pick": "GG",
-        "odds": 1.31,
-        "prob": 0.765,
-        "hour": "21:30",
-        "sport": "soccer_epl",
-        "status": "pending"
-      }
-    ]
-  },
-  {
-    "id": "rb_2026-12-29_Auto #2",
-    "date": "2026-12-29",
-    "kind": "Auto #2",
-    "stake": 100,
-    "odds": 1.7,
-    "status": "pending",
-    "profit": 0,
-    "legs": [
-      {
-        "match": "Everton vs Manchester City",
-        "pick": "12",
-        "odds": 1.3,
-        "prob": 0.772,
-        "hour": "22:15",
-        "sport": "soccer_epl",
-        "status": "pending"
-      },
-      {
-        "match": "Tottenham Hotspur vs Brighton and Hove Albion",
-        "pick": "GG",
-        "odds": 1.31,
-        "prob": 0.765,
-        "hour": "21:30",
-        "sport": "soccer_epl",
-        "status": "pending"
-      }
-    ]
-  }
+ {
+  "id": "rb_2026-12-26_Auto #1",
+  "date": "2026-12-26",
+  "kind": "Auto #1",
+  "stake": 100,
+  "odds": 1.57,
+  "status": "pending",
+  "profit": 0,
+  "legs": [
+   {
+    "match": "Ipswich Town vs Brentford",
+    "pick": "X2",
+    "odds": 1.25,
+    "prob": 0.801,
+    "hour": "17:00",
+    "sport": "soccer_epl",
+    "status": "pending"
+   },
+   {
+    "match": "Everton vs Sunderland",
+    "pick": "1X",
+    "odds": 1.26,
+    "prob": 0.792,
+    "hour": "17:00",
+    "sport": "soccer_epl",
+    "status": "pending"
+   }
+  ]
+ },
+ {
+  "id": "rb_2026-12-26_Auto #2",
+  "date": "2026-12-26",
+  "kind": "Auto #2",
+  "stake": 100,
+  "odds": 1.65,
+  "status": "pending",
+  "profit": 0,
+  "legs": [
+   {
+    "match": "Hull City vs Liverpool",
+    "pick": "12",
+    "odds": 1.27,
+    "prob": 0.789,
+    "hour": "19:30",
+    "sport": "soccer_epl",
+    "status": "pending"
+   },
+   {
+    "match": "Fulham vs Brighton and Hove Albion",
+    "pick": "X2",
+    "odds": 1.3,
+    "prob": 0.767,
+    "hour": "17:00",
+    "sport": "soccer_epl",
+    "status": "pending"
+   }
+  ]
+ },
+ {
+  "id": "rb_2026-12-26_Auto #3",
+  "date": "2026-12-26",
+  "kind": "Auto #3",
+  "stake": 100,
+  "odds": 1.79,
+  "status": "pending",
+  "profit": 0,
+  "legs": [
+   {
+    "match": "Newcastle United vs Manchester City",
+    "pick": "12",
+    "odds": 1.31,
+    "prob": 0.764,
+    "hour": "22:00",
+    "sport": "soccer_epl",
+    "status": "pending"
+   },
+   {
+    "match": "Tottenham Hotspur vs Bournemouth",
+    "pick": "12",
+    "odds": 1.37,
+    "prob": 0.729,
+    "hour": "17:00",
+    "sport": "soccer_epl",
+    "status": "pending"
+   }
+  ]
+ },
+ {
+  "id": "rb_2026-12-26_Auto #4",
+  "date": "2026-12-26",
+  "kind": "Auto #4",
+  "stake": 100,
+  "odds": 1.57,
+  "status": "pending",
+  "profit": 0,
+  "legs": [
+   {
+    "match": "Ipswich Town vs Brentford",
+    "pick": "X2",
+    "odds": 1.25,
+    "prob": 0.801,
+    "hour": "17:00",
+    "sport": "soccer_epl",
+    "status": "pending"
+   },
+   {
+    "match": "Everton vs Sunderland",
+    "pick": "1X",
+    "odds": 1.26,
+    "prob": 0.792,
+    "hour": "17:00",
+    "sport": "soccer_epl",
+    "status": "pending"
+   }
+  ]
+ },
+ {
+  "id": "rb_2026-12-26_Auto #5",
+  "date": "2026-12-26",
+  "kind": "Auto #5",
+  "stake": 100,
+  "odds": 1.57,
+  "status": "pending",
+  "profit": 0,
+  "legs": [
+   {
+    "match": "Ipswich Town vs Brentford",
+    "pick": "X2",
+    "odds": 1.25,
+    "prob": 0.801,
+    "hour": "17:00",
+    "sport": "soccer_epl",
+    "status": "pending"
+   },
+   {
+    "match": "Everton vs Sunderland",
+    "pick": "1X",
+    "odds": 1.26,
+    "prob": 0.792,
+    "hour": "17:00",
+    "sport": "soccer_epl",
+    "status": "pending"
+   }
+  ]
+ },
+ {
+  "id": "rb_2026-12-27_Auto #1",
+  "date": "2026-12-27",
+  "kind": "Auto #1",
+  "stake": 100,
+  "odds": 1.68,
+  "status": "pending",
+  "profit": 0,
+  "legs": [
+   {
+    "match": "Coventry City vs Chelsea",
+    "pick": "X2",
+    "odds": 1.25,
+    "prob": 0.8,
+    "hour": "16:00",
+    "sport": "soccer_epl",
+    "status": "pending"
+   },
+   {
+    "match": "Manchester United vs Nottingham Forest",
+    "pick": "12",
+    "odds": 1.34,
+    "prob": 0.745,
+    "hour": "18:30",
+    "sport": "soccer_epl",
+    "status": "pending"
+   }
+  ]
+ },
+ {
+  "id": "rb_2026-12-27_Auto #2",
+  "date": "2026-12-27",
+  "kind": "Auto #2",
+  "stake": 100,
+  "odds": 1.68,
+  "status": "pending",
+  "profit": 0,
+  "legs": [
+   {
+    "match": "Coventry City vs Chelsea",
+    "pick": "X2",
+    "odds": 1.25,
+    "prob": 0.8,
+    "hour": "16:00",
+    "sport": "soccer_epl",
+    "status": "pending"
+   },
+   {
+    "match": "Manchester United vs Nottingham Forest",
+    "pick": "12",
+    "odds": 1.34,
+    "prob": 0.745,
+    "hour": "18:30",
+    "sport": "soccer_epl",
+    "status": "pending"
+   }
+  ]
+ },
+ {
+  "id": "rb_2026-12-29_Auto #1",
+  "date": "2026-12-29",
+  "kind": "Auto #1",
+  "stake": 100,
+  "odds": 1.7,
+  "status": "pending",
+  "profit": 0,
+  "legs": [
+   {
+    "match": "Everton vs Manchester City",
+    "pick": "12",
+    "odds": 1.3,
+    "prob": 0.772,
+    "hour": "22:15",
+    "sport": "soccer_epl",
+    "status": "pending"
+   },
+   {
+    "match": "Tottenham Hotspur vs Brighton and Hove Albion",
+    "pick": "GG",
+    "odds": 1.31,
+    "prob": 0.765,
+    "hour": "21:30",
+    "sport": "soccer_epl",
+    "status": "pending"
+   }
+  ]
+ },
+ {
+  "id": "rb_2026-12-29_Auto #2",
+  "date": "2026-12-29",
+  "kind": "Auto #2",
+  "stake": 100,
+  "odds": 1.7,
+  "status": "pending",
+  "profit": 0,
+  "legs": [
+   {
+    "match": "Everton vs Manchester City",
+    "pick": "12",
+    "odds": 1.3,
+    "prob": 0.772,
+    "hour": "22:15",
+    "sport": "soccer_epl",
+    "status": "pending"
+   },
+   {
+    "match": "Tottenham Hotspur vs Brighton and Hove Albion",
+    "pick": "GG",
+    "odds": 1.31,
+    "prob": 0.765,
+    "hour": "21:30",
+    "sport": "soccer_epl",
+    "status": "pending"
+   }
+  ]
+ }
 ]
