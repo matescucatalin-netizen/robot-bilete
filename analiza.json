@@ -555,7 +555,7 @@
  {
   "date": "2026-12-27",
   "size": 3,
-  "status": "pending",
+  "status": "loss",
   "legs": [
    {
     "id": "560704",
@@ -563,11 +563,12 @@
     "time": "27.12 21:00",
     "pick": "X2",
     "prob": 0.829,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/354.png",
      "https://crests.football-data.org/57.png"
-    ]
+    ],
+    "score": "1-1 (pauză 0-0)"
    },
    {
     "id": "560703",
@@ -575,11 +576,12 @@
     "time": "27.12 18:30",
     "pick": "X2",
     "prob": 0.709,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/66.png",
      "https://crests.football-data.org/351.png"
-    ]
+    ],
+    "score": "2-0 (pauză 0-0)"
    },
    {
     "id": "560706",
@@ -600,7 +602,7 @@
   "date": "2026-12-27",
   "size": 0,
   "kind": "3 x Peste 1.5",
-  "status": "pending",
+  "status": "win",
   "legs": [
    {
     "id": "560704",
@@ -608,11 +610,12 @@
     "time": "27.12 21:00",
     "pick": "Peste 1.5",
     "prob": 0.922,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/354.png",
      "https://crests.football-data.org/57.png"
-    ]
+    ],
+    "score": "1-1 (pauză 0-0)"
    },
    {
     "id": "560703",
@@ -620,11 +623,12 @@
     "time": "27.12 18:30",
     "pick": "Peste 1.5",
     "prob": 0.882,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/66.png",
      "https://crests.football-data.org/351.png"
-    ]
+    ],
+    "score": "2-0 (pauză 0-0)"
    },
    {
     "id": "560706",
@@ -645,7 +649,7 @@
   "date": "2026-12-27",
   "size": 0,
   "kind": "3 x Peste 2.5",
-  "status": "pending",
+  "status": "loss",
   "legs": [
    {
     "id": "560704",
@@ -653,11 +657,12 @@
     "time": "27.12 21:00",
     "pick": "Peste 2.5",
     "prob": 0.679,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/354.png",
      "https://crests.football-data.org/57.png"
-    ]
+    ],
+    "score": "1-1 (pauză 0-0)"
    },
    {
     "id": "560703",
@@ -665,11 +670,12 @@
     "time": "27.12 18:30",
     "pick": "Peste 2.5",
     "prob": 0.639,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/66.png",
      "https://crests.football-data.org/351.png"
-    ]
+    ],
+    "score": "2-0 (pauză 0-0)"
    },
    {
     "id": "560706",
@@ -690,7 +696,7 @@
   "date": "2026-12-27",
   "size": 0,
   "kind": "3 x X2",
-  "status": "pending",
+  "status": "loss",
   "legs": [
    {
     "id": "560704",
@@ -698,11 +704,12 @@
     "time": "27.12 21:00",
     "pick": "X2",
     "prob": 0.829,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/354.png",
      "https://crests.football-data.org/57.png"
-    ]
+    ],
+    "score": "1-1 (pauză 0-0)"
    },
    {
     "id": "560703",
@@ -710,11 +717,12 @@
     "time": "27.12 18:30",
     "pick": "X2",
     "prob": 0.709,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/66.png",
      "https://crests.football-data.org/351.png"
-    ]
+    ],
+    "score": "2-0 (pauză 0-0)"
    },
    {
     "id": "560706",
@@ -735,7 +743,7 @@
   "date": "2026-12-27",
   "size": 0,
   "kind": "3 x 12",
-  "status": "pending",
+  "status": "loss",
   "legs": [
    {
     "id": "560706",
@@ -756,11 +764,12 @@
     "time": "27.12 21:00",
     "pick": "12",
     "prob": 0.675,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/354.png",
      "https://crests.football-data.org/57.png"
-    ]
+    ],
+    "score": "1-1 (pauză 0-0)"
    },
    {
     "id": "560703",
@@ -768,11 +777,12 @@
     "time": "27.12 18:30",
     "pick": "12",
     "prob": 0.675,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/66.png",
      "https://crests.football-data.org/351.png"
-    ]
+    ],
+    "score": "2-0 (pauză 0-0)"
    }
   ]
  },
@@ -780,7 +790,7 @@
   "date": "2026-12-27",
   "size": 0,
   "kind": "3 x Gazde peste 0.5",
-  "status": "pending",
+  "status": "win",
   "legs": [
    {
     "id": "560703",
@@ -788,11 +798,12 @@
     "time": "27.12 18:30",
     "pick": "Gazde peste 0.5",
     "prob": 0.838,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/66.png",
      "https://crests.football-data.org/351.png"
-    ]
+    ],
+    "score": "2-0 (pauză 0-0)"
    },
    {
     "id": "560704",
@@ -800,11 +811,12 @@
     "time": "27.12 21:00",
     "pick": "Gazde peste 0.5",
     "prob": 0.798,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/354.png",
      "https://crests.football-data.org/57.png"
-    ]
+    ],
+    "score": "1-1 (pauză 0-0)"
    },
    {
     "id": "560706",
@@ -825,7 +837,7 @@
   "date": "2026-12-27",
   "size": 0,
   "kind": "3 x Oaspeții marchează",
-  "status": "pending",
+  "status": "loss",
   "legs": [
    {
     "id": "560704",
@@ -833,11 +845,12 @@
     "time": "27.12 21:00",
     "pick": "Oaspeții marchează",
     "prob": 0.945,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/354.png",
      "https://crests.football-data.org/57.png"
-    ]
+    ],
+    "score": "1-1 (pauză 0-0)"
    },
    {
     "id": "560703",
@@ -845,11 +858,12 @@
     "time": "27.12 18:30",
     "pick": "Oaspeții marchează",
     "prob": 0.785,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/66.png",
      "https://crests.football-data.org/351.png"
-    ]
+    ],
+    "score": "2-0 (pauză 0-0)"
    },
    {
     "id": "560706",
@@ -870,7 +884,7 @@
   "date": "2026-12-27",
   "size": 0,
   "kind": "3 x Gol în prima repriză",
-  "status": "pending",
+  "status": "loss",
   "legs": [
    {
     "id": "560703",
@@ -878,11 +892,12 @@
     "time": "27.12 18:30",
     "pick": "Gol în prima repriză",
     "prob": 0.867,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/66.png",
      "https://crests.football-data.org/351.png"
-    ]
+    ],
+    "score": "2-0 (pauză 0-0)"
    },
    {
     "id": "560704",
@@ -890,11 +905,12 @@
     "time": "27.12 21:00",
     "pick": "Gol în prima repriză",
     "prob": 0.827,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/354.png",
      "https://crests.football-data.org/57.png"
-    ]
+    ],
+    "score": "1-1 (pauză 0-0)"
    },
    {
     "id": "560706",
@@ -915,7 +931,7 @@
   "date": "2026-12-27",
   "size": 0,
   "kind": "3 x acasă/deplasare",
-  "status": "pending",
+  "status": "loss",
   "legs": [
    {
     "id": "560706",
@@ -936,11 +952,12 @@
     "time": "27.12 21:00",
     "pick": "PSF 2",
     "prob": 0.636,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/354.png",
      "https://crests.football-data.org/57.png"
-    ]
+    ],
+    "score": "1-1 (pauză 0-0)"
    },
    {
     "id": "560703",
@@ -948,11 +965,12 @@
     "time": "27.12 18:30",
     "pick": "Prima repriză 2+ goluri",
     "prob": 0.61,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/66.png",
      "https://crests.football-data.org/351.png"
-    ]
+    ],
+    "score": "2-0 (pauză 0-0)"
    }
   ]
  }
