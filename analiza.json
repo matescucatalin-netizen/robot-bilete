@@ -985,11 +985,12 @@
     "time": "28.12 20:45",
     "pick": "Sub 3.5",
     "prob": 0.763,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5533.png",
      "https://crests.football-data.org/712.png"
-    ]
+    ],
+    "score": "1-1 (pauză 1-1)"
    },
    {
     "id": "567394",
@@ -1009,11 +1010,12 @@
     "time": "28.12 20:00",
     "pick": "PSF 2",
     "prob": 0.683,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5575.png",
      "https://crests.football-data.org/5613.png"
-    ]
+    ],
+    "score": "0-2 (pauză 0-0)"
    }
   ]
  },
@@ -1029,11 +1031,12 @@
     "time": "28.12 20:00",
     "pick": "Peste 1.5",
     "prob": 0.84,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5575.png",
      "https://crests.football-data.org/5613.png"
-    ]
+    ],
+    "score": "0-2 (pauză 0-0)"
    },
    {
     "id": "567394",
@@ -1053,11 +1056,12 @@
     "time": "28.12 20:45",
     "pick": "Peste 1.5",
     "prob": 0.56,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5533.png",
      "https://crests.football-data.org/712.png"
-    ]
+    ],
+    "score": "1-1 (pauză 1-1)"
    }
   ]
  },
@@ -1073,11 +1077,12 @@
     "time": "28.12 20:45",
     "pick": "Sub 3.5",
     "prob": 0.763,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5533.png",
      "https://crests.football-data.org/712.png"
-    ]
+    ],
+    "score": "1-1 (pauză 1-1)"
    },
    {
     "id": "567399",
@@ -1085,11 +1090,12 @@
     "time": "28.12 20:00",
     "pick": "Sub 3.5",
     "prob": 0.643,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5575.png",
      "https://crests.football-data.org/5613.png"
-    ]
+    ],
+    "score": "0-2 (pauză 0-0)"
    },
    {
     "id": "567394",
@@ -1117,11 +1123,12 @@
     "time": "28.12 20:45",
     "pick": "Sub 4.5",
     "prob": 0.879,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5533.png",
      "https://crests.football-data.org/712.png"
-    ]
+    ],
+    "score": "1-1 (pauză 1-1)"
    },
    {
     "id": "567394",
@@ -1141,11 +1148,12 @@
     "time": "28.12 20:00",
     "pick": "Sub 4.5",
     "prob": 0.759,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5575.png",
      "https://crests.football-data.org/5613.png"
-    ]
+    ],
+    "score": "0-2 (pauză 0-0)"
    }
   ]
  },
@@ -1153,7 +1161,7 @@
   "date": "2026-12-28",
   "size": 0,
   "kind": "3 x 12",
-  "status": "pending",
+  "status": "loss",
   "legs": [
    {
     "id": "567394",
@@ -1173,11 +1181,12 @@
     "time": "28.12 20:00",
     "pick": "12",
     "prob": 0.792,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5575.png",
      "https://crests.football-data.org/5613.png"
-    ]
+    ],
+    "score": "0-2 (pauză 0-0)"
    },
    {
     "id": "567398",
@@ -1185,11 +1194,12 @@
     "time": "28.12 20:45",
     "pick": "12",
     "prob": 0.712,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/5533.png",
      "https://crests.football-data.org/712.png"
-    ]
+    ],
+    "score": "1-1 (pauză 1-1)"
    }
   ]
  },
@@ -1197,7 +1207,7 @@
   "date": "2026-12-28",
   "size": 0,
   "kind": "3 x Gazde peste 0.5",
-  "status": "pending",
+  "status": "loss",
   "legs": [
    {
     "id": "567394",
@@ -1217,11 +1227,12 @@
     "time": "28.12 20:00",
     "pick": "Gazde peste 0.5",
     "prob": 0.719,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/5575.png",
      "https://crests.football-data.org/5613.png"
-    ]
+    ],
+    "score": "0-2 (pauză 0-0)"
    },
    {
     "id": "567398",
@@ -1229,11 +1240,12 @@
     "time": "28.12 20:45",
     "pick": "Gazde peste 0.5",
     "prob": 0.639,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5533.png",
      "https://crests.football-data.org/712.png"
-    ]
+    ],
+    "score": "1-1 (pauză 1-1)"
    }
   ]
  },
@@ -1249,11 +1261,12 @@
     "time": "28.12 20:00",
     "pick": "Oaspeții marchează",
     "prob": 0.867,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5575.png",
      "https://crests.football-data.org/5613.png"
-    ]
+    ],
+    "score": "0-2 (pauză 0-0)"
    },
    {
     "id": "567398",
@@ -1261,11 +1274,12 @@
     "time": "28.12 20:45",
     "pick": "Oaspeții marchează",
     "prob": 0.747,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5533.png",
      "https://crests.football-data.org/712.png"
-    ]
+    ],
+    "score": "1-1 (pauză 1-1)"
    },
    {
     "id": "567394",
@@ -1285,7 +1299,7 @@
   "date": "2026-12-28",
   "size": 0,
   "kind": "3 x Gol în prima repriză",
-  "status": "pending",
+  "status": "loss",
   "legs": [
    {
     "id": "567399",
@@ -1293,11 +1307,12 @@
     "time": "28.12 20:00",
     "pick": "Gol în prima repriză",
     "prob": 0.828,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/5575.png",
      "https://crests.football-data.org/5613.png"
-    ]
+    ],
+    "score": "0-2 (pauză 0-0)"
    },
    {
     "id": "567394",
@@ -1317,11 +1332,12 @@
     "time": "28.12 20:45",
     "pick": "Gol în prima repriză",
     "prob": 0.628,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5533.png",
      "https://crests.football-data.org/712.png"
-    ]
+    ],
+    "score": "1-1 (pauză 1-1)"
    }
   ]
  },
@@ -1337,11 +1353,12 @@
     "time": "28.12 20:00",
     "pick": "Sub 3.5",
     "prob": 0.753,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5575.png",
      "https://crests.football-data.org/5613.png"
-    ]
+    ],
+    "score": "0-2 (pauză 0-0)"
    },
    {
     "id": "567394",
@@ -1361,11 +1378,12 @@
     "time": "28.12 20:45",
     "pick": "PSF X",
     "prob": 0.641,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/5533.png",
      "https://crests.football-data.org/712.png"
-    ]
+    ],
+    "score": "1-1 (pauză 1-1)"
    }
   ]
  }
