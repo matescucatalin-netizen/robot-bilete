@@ -236,5 +236,109 @@
    "https://crests.football-data.org/498.png"
   ],
   "score": "3-1"
+ },
+ {
+  "date": "2026-12-30",
+  "id": "560712",
+  "match": "Fulham FC - Arsenal FC",
+  "time": "30.12 21:30",
+  "pick": "X2",
+  "prob": 0.834,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/63.png",
+   "https://crests.football-data.org/57.png"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "id": "560713",
+  "match": "Coventry City FC - Brentford FC",
+  "time": "30.12 21:30",
+  "pick": "X2",
+  "prob": 0.714,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/1076.png",
+   "https://crests.football-data.org/402.png"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "id": "560715",
+  "match": "Newcastle United FC - Nottingham Forest FC",
+  "time": "30.12 21:30",
+  "pick": "Sub 3.5",
+  "prob": 0.722,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/67.png",
+   "https://crests.football-data.org/351.png"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "id": "560717",
+  "match": "Manchester United FC - Sunderland AFC",
+  "time": "30.12 21:30",
+  "pick": "X2",
+  "prob": 0.714,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/66.png",
+   "https://crests.football-data.org/71.png"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "id": "560721",
+  "match": "Crystal Palace FC - AFC Bournemouth",
+  "time": "30.12 21:30",
+  "pick": "X2",
+  "prob": 0.754,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/354.png",
+   "https://crests.football-data.org/bournemouth.png"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "id": "560714",
+  "match": "Aston Villa FC - Liverpool FC",
+  "time": "30.12 22:15",
+  "pick": "X2",
+  "prob": 0.674,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/58.png",
+   "https://crests.football-data.org/64.png"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "id": "560718",
+  "match": "Ipswich Town FC - Chelsea FC",
+  "time": "30.12 22:15",
+  "pick": "PSF 2",
+  "prob": 0.562,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/349.png",
+   "https://crests.football-data.org/61.png"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "id": "567400",
+  "match": "GD Estoril Praia - FC Alverca",
+  "time": "30.12 22:15",
+  "pick": "PSF 2",
+  "prob": 0.562,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/582.png",
+   "https://crests.football-data.org/7822.png"
+  ]
  }
 ]

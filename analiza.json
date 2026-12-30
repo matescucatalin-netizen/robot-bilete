@@ -1787,5 +1787,200 @@
     "score": "0-5 (pauză 0-3)"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "size": 0,
+  "level": "Simplu",
+  "kind": "Simplu",
+  "status": "pending",
+  "legs": [
+   {
+    "id": "560712",
+    "match": "Fulham FC - Arsenal FC",
+    "time": "30.12 21:30",
+    "pick": "Oaspeții marchează",
+    "prob": 0.907,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/63.png",
+     "https://crests.football-data.org/57.png"
+    ]
+   },
+   {
+    "id": "560713",
+    "match": "Coventry City FC - Brentford FC",
+    "time": "30.12 21:30",
+    "pick": "Peste 1.5",
+    "prob": 0.88,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/1076.png",
+     "https://crests.football-data.org/402.png"
+    ]
+   },
+   {
+    "id": "560721",
+    "match": "Crystal Palace FC - AFC Bournemouth",
+    "time": "30.12 21:30",
+    "pick": "Sub 4.5",
+    "prob": 0.799,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/354.png",
+     "https://crests.football-data.org/bournemouth.png"
+    ]
+   },
+   {
+    "id": "560718",
+    "match": "Ipswich Town FC - Chelsea FC",
+    "time": "30.12 22:15",
+    "pick": "Gol în prima repriză",
+    "prob": 0.788,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/349.png",
+     "https://crests.football-data.org/61.png"
+    ]
+   },
+   {
+    "id": "560715",
+    "match": "Newcastle United FC - Nottingham Forest FC",
+    "time": "30.12 21:30",
+    "pick": "Gazde peste 0.5",
+    "prob": 0.839,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/67.png",
+     "https://crests.football-data.org/351.png"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "size": 0,
+  "level": "Mediu",
+  "kind": "Mediu",
+  "status": "pending",
+  "legs": [
+   {
+    "id": "560717",
+    "match": "Manchester United FC - Sunderland AFC",
+    "time": "30.12 21:30",
+    "pick": "X2",
+    "prob": 0.714,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/66.png",
+     "https://crests.football-data.org/71.png"
+    ]
+   },
+   {
+    "id": "560714",
+    "match": "Aston Villa FC - Liverpool FC",
+    "time": "30.12 22:15",
+    "pick": "Sub 3.5",
+    "prob": 0.682,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/58.png",
+     "https://crests.football-data.org/64.png"
+    ]
+   },
+   {
+    "id": "567400",
+    "match": "GD Estoril Praia - FC Alverca",
+    "time": "30.12 22:15",
+    "pick": "PSF 2",
+    "prob": 0.562,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/582.png",
+     "https://crests.football-data.org/7822.png"
+    ]
+   },
+   {
+    "id": "560712",
+    "match": "Fulham FC - Arsenal FC",
+    "time": "30.12 21:30",
+    "pick": "PSF X",
+    "prob": 0.739,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/63.png",
+     "https://crests.football-data.org/57.png"
+    ]
+   },
+   {
+    "id": "560713",
+    "match": "Coventry City FC - Brentford FC",
+    "time": "30.12 21:30",
+    "pick": "Oaspeții marchează",
+    "prob": 0.827,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/1076.png",
+     "https://crests.football-data.org/402.png"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "size": 0,
+  "level": "Hard",
+  "kind": "Hard",
+  "status": "pending",
+  "legs": [
+   {
+    "id": "560721",
+    "match": "Crystal Palace FC - AFC Bournemouth",
+    "time": "30.12 21:30",
+    "pick": "GG și peste 2.5",
+    "prob": 0.495,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/354.png",
+     "https://crests.football-data.org/bournemouth.png"
+    ]
+   },
+   {
+    "id": "560718",
+    "match": "Ipswich Town FC - Chelsea FC",
+    "time": "30.12 22:15",
+    "pick": "PSF 2",
+    "prob": 0.562,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/349.png",
+     "https://crests.football-data.org/61.png"
+    ]
+   },
+   {
+    "id": "560715",
+    "match": "Newcastle United FC - Nottingham Forest FC",
+    "time": "30.12 21:30",
+    "pick": "Prima repriză 2+ goluri",
+    "prob": 0.399,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/67.png",
+     "https://crests.football-data.org/351.png"
+    ]
+   },
+   {
+    "id": "560717",
+    "match": "Manchester United FC - Sunderland AFC",
+    "time": "30.12 21:30",
+    "pick": "Peste 3.5",
+    "prob": 0.438,
+    "status": "pending",
+    "crests": [
+     "https://crests.football-data.org/66.png",
+     "https://crests.football-data.org/71.png"
+    ]
+   }
+  ]
  }
 ]
