@@ -244,11 +244,12 @@
   "time": "30.12 21:30",
   "pick": "X2",
   "prob": 0.834,
-  "status": "pending",
+  "status": "win",
   "crests": [
    "https://crests.football-data.org/63.png",
    "https://crests.football-data.org/57.png"
-  ]
+  ],
+  "score": "1-2"
  },
  {
   "date": "2026-12-30",
@@ -257,11 +258,12 @@
   "time": "30.12 21:30",
   "pick": "X2",
   "prob": 0.714,
-  "status": "pending",
+  "status": "win",
   "crests": [
    "https://crests.football-data.org/1076.png",
    "https://crests.football-data.org/402.png"
-  ]
+  ],
+  "score": "1-3"
  },
  {
   "date": "2026-12-30",
@@ -270,11 +272,12 @@
   "time": "30.12 21:30",
   "pick": "Sub 3.5",
   "prob": 0.722,
-  "status": "pending",
+  "status": "loss",
   "crests": [
    "https://crests.football-data.org/67.png",
    "https://crests.football-data.org/351.png"
-  ]
+  ],
+  "score": "2-2"
  },
  {
   "date": "2026-12-30",
@@ -283,11 +286,12 @@
   "time": "30.12 21:30",
   "pick": "X2",
   "prob": 0.714,
-  "status": "pending",
+  "status": "loss",
   "crests": [
    "https://crests.football-data.org/66.png",
    "https://crests.football-data.org/71.png"
-  ]
+  ],
+  "score": "2-0"
  },
  {
   "date": "2026-12-30",
@@ -296,11 +300,12 @@
   "time": "30.12 21:30",
   "pick": "X2",
   "prob": 0.754,
-  "status": "pending",
+  "status": "win",
   "crests": [
    "https://crests.football-data.org/354.png",
    "https://crests.football-data.org/bournemouth.png"
-  ]
+  ],
+  "score": "0-2"
  },
  {
   "date": "2026-12-30",
@@ -309,11 +314,12 @@
   "time": "30.12 22:15",
   "pick": "X2",
   "prob": 0.674,
-  "status": "pending",
+  "status": "win",
   "crests": [
    "https://crests.football-data.org/58.png",
    "https://crests.football-data.org/64.png"
-  ]
+  ],
+  "score": "2-5"
  },
  {
   "date": "2026-12-30",
@@ -322,11 +328,12 @@
   "time": "30.12 22:15",
   "pick": "PSF 2",
   "prob": 0.562,
-  "status": "pending",
+  "status": "win",
   "crests": [
    "https://crests.football-data.org/349.png",
    "https://crests.football-data.org/61.png"
-  ]
+  ],
+  "score": "0-4"
  },
  {
   "date": "2026-12-30",
@@ -335,10 +342,11 @@
   "time": "30.12 22:15",
   "pick": "PSF 2",
   "prob": 0.562,
-  "status": "pending",
+  "status": "loss",
   "crests": [
    "https://crests.football-data.org/582.png",
    "https://crests.football-data.org/7822.png"
-  ]
+  ],
+  "score": "1-1"
  }
 ]

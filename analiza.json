@@ -1793,7 +1793,7 @@
   "size": 0,
   "level": "Simplu",
   "kind": "Simplu",
-  "status": "pending",
+  "status": "win",
   "legs": [
    {
     "id": "560712",
@@ -1801,11 +1801,12 @@
     "time": "30.12 21:30",
     "pick": "Oaspeții marchează",
     "prob": 0.907,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/63.png",
      "https://crests.football-data.org/57.png"
-    ]
+    ],
+    "score": "1-2 (pauză 1-2)"
    },
    {
     "id": "560713",
@@ -1813,11 +1814,12 @@
     "time": "30.12 21:30",
     "pick": "Peste 1.5",
     "prob": 0.88,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/1076.png",
      "https://crests.football-data.org/402.png"
-    ]
+    ],
+    "score": "1-3 (pauză 1-2)"
    },
    {
     "id": "560721",
@@ -1825,11 +1827,12 @@
     "time": "30.12 21:30",
     "pick": "Sub 4.5",
     "prob": 0.799,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/354.png",
      "https://crests.football-data.org/bournemouth.png"
-    ]
+    ],
+    "score": "0-2 (pauză 0-0)"
    },
    {
     "id": "560718",
@@ -1837,11 +1840,12 @@
     "time": "30.12 22:15",
     "pick": "Gol în prima repriză",
     "prob": 0.788,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/349.png",
      "https://crests.football-data.org/61.png"
-    ]
+    ],
+    "score": "0-4 (pauză 0-1)"
    },
    {
     "id": "560715",
@@ -1849,11 +1853,12 @@
     "time": "30.12 21:30",
     "pick": "Gazde peste 0.5",
     "prob": 0.839,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/67.png",
      "https://crests.football-data.org/351.png"
-    ]
+    ],
+    "score": "2-2 (pauză 2-0)"
    }
   ]
  },
@@ -1862,7 +1867,7 @@
   "size": 0,
   "level": "Mediu",
   "kind": "Mediu",
-  "status": "pending",
+  "status": "loss",
   "legs": [
    {
     "id": "560717",
@@ -1870,11 +1875,12 @@
     "time": "30.12 21:30",
     "pick": "X2",
     "prob": 0.714,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/66.png",
      "https://crests.football-data.org/71.png"
-    ]
+    ],
+    "score": "2-0 (pauză 1-0)"
    },
    {
     "id": "560714",
@@ -1882,11 +1888,12 @@
     "time": "30.12 22:15",
     "pick": "Sub 3.5",
     "prob": 0.682,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/58.png",
      "https://crests.football-data.org/64.png"
-    ]
+    ],
+    "score": "2-5 (pauză 2-1)"
    },
    {
     "id": "567400",
@@ -1894,11 +1901,12 @@
     "time": "30.12 22:15",
     "pick": "PSF 2",
     "prob": 0.562,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/582.png",
      "https://crests.football-data.org/7822.png"
-    ]
+    ],
+    "score": "1-1 (pauză 1-0)"
    },
    {
     "id": "560712",
@@ -1906,11 +1914,12 @@
     "time": "30.12 21:30",
     "pick": "PSF X",
     "prob": 0.739,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/63.png",
      "https://crests.football-data.org/57.png"
-    ]
+    ],
+    "score": "1-2 (pauză 1-2)"
    },
    {
     "id": "560713",
@@ -1918,11 +1927,12 @@
     "time": "30.12 21:30",
     "pick": "Oaspeții marchează",
     "prob": 0.827,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/1076.png",
      "https://crests.football-data.org/402.png"
-    ]
+    ],
+    "score": "1-3 (pauză 1-2)"
    }
   ]
  },
@@ -1931,7 +1941,7 @@
   "size": 0,
   "level": "Hard",
   "kind": "Hard",
-  "status": "pending",
+  "status": "loss",
   "legs": [
    {
     "id": "560721",
@@ -1939,11 +1949,12 @@
     "time": "30.12 21:30",
     "pick": "GG și peste 2.5",
     "prob": 0.495,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/354.png",
      "https://crests.football-data.org/bournemouth.png"
-    ]
+    ],
+    "score": "0-2 (pauză 0-0)"
    },
    {
     "id": "560718",
@@ -1951,11 +1962,12 @@
     "time": "30.12 22:15",
     "pick": "PSF 2",
     "prob": 0.562,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/349.png",
      "https://crests.football-data.org/61.png"
-    ]
+    ],
+    "score": "0-4 (pauză 0-1)"
    },
    {
     "id": "560715",
@@ -1963,11 +1975,12 @@
     "time": "30.12 21:30",
     "pick": "Prima repriză 2+ goluri",
     "prob": 0.399,
-    "status": "pending",
+    "status": "win",
     "crests": [
      "https://crests.football-data.org/67.png",
      "https://crests.football-data.org/351.png"
-    ]
+    ],
+    "score": "2-2 (pauză 2-0)"
    },
    {
     "id": "560717",
@@ -1975,11 +1988,12 @@
     "time": "30.12 21:30",
     "pick": "Peste 3.5",
     "prob": 0.438,
-    "status": "pending",
+    "status": "loss",
     "crests": [
      "https://crests.football-data.org/66.png",
      "https://crests.football-data.org/71.png"
-    ]
+    ],
+    "score": "2-0 (pauză 1-0)"
    }
   ]
  }
