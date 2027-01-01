@@ -348,5 +348,161 @@
    "https://crests.football-data.org/7822.png"
   ],
   "score": "1-1"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "560724",
+  "match": "Leeds United FC - Everton FC",
+  "time": "01.01 22:00",
+  "pick": "Sub 3.5",
+  "prob": 0.722,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/341.png",
+   "https://crests.football-data.org/62.png"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "id": "562049",
+  "match": "Middlesbrough FC - Preston North End FC",
+  "time": "01.01 17:00",
+  "pick": "Sub 3.5",
+  "prob": 0.722,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/343.png",
+   "https://crests.football-data.org/1081.png"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "id": "562050",
+  "match": "Southampton FC - Cardiff City FC",
+  "time": "01.01 17:00",
+  "pick": "Repriza 2 cu mai multe goluri",
+  "prob": 0.614,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/340.png",
+   "https://crests.football-data.org/715.png"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "id": "562051",
+  "match": "Watford FC - Queens Park Rangers FC",
+  "time": "01.01 17:00",
+  "pick": "X2",
+  "prob": 0.754,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/346.png",
+   "https://crests.football-data.org/69.png"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "id": "562053",
+  "match": "Derby County FC - Blackburn Rovers FC",
+  "time": "01.01 17:00",
+  "pick": "PSF X",
+  "prob": 0.699,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/342.png",
+   "https://crests.football-data.org/59.png"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "id": "562054",
+  "match": "Birmingham City FC - Portsmouth FC",
+  "time": "01.01 17:00",
+  "pick": "Sub 3.5",
+  "prob": 0.722,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/332.png",
+   "https://crests.football-data.org/325.png"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "id": "562055",
+  "match": "West Bromwich Albion FC - Stoke City FC",
+  "time": "01.01 17:00",
+  "pick": "Sub 3.5",
+  "prob": 0.762,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/74.png",
+   "https://crests.football-data.org/70.png"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "id": "562056",
+  "match": "Norwich City FC - Lincoln City FC",
+  "time": "01.01 17:00",
+  "pick": "1X",
+  "prob": 0.895,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/68.png",
+   "https://crests.football-data.org/1126.png"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "id": "562057",
+  "match": "Swansea City AFC - Charlton Athletic FC",
+  "time": "01.01 17:00",
+  "pick": "PSF X",
+  "prob": 0.659,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/72.png",
+   "https://crests.football-data.org/348.png"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "id": "562058",
+  "match": "Wrexham AFC - Bolton Wanderers FC",
+  "time": "01.01 17:00",
+  "pick": "GG",
+  "prob": 0.676,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/404.png",
+   "https://crests.football-data.org/60.png"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "id": "562060",
+  "match": "Bristol City FC - West Ham United FC",
+  "time": "01.01 17:00",
+  "pick": "X2",
+  "prob": 0.794,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/387.png",
+   "https://crests.football-data.org/563.png"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "id": "562052",
+  "match": "Burnley FC - Sheffield United FC",
+  "time": "01.01 19:30",
+  "pick": "X2",
+  "prob": 0.754,
+  "status": "pending",
+  "crests": [
+   "https://crests.football-data.org/328.png",
+   "https://crests.football-data.org/356.png"
+  ]
  }
 ]
