@@ -259,5 +259,96 @@
     "status": "pending"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "cota 2.00",
+  "odds": 2.04,
+  "status": "pending",
+  "legs": [
+   {
+    "day": "2027-01-02",
+    "time": "02.01 17:00",
+    "id": "b8a1f873d3951ef7d81eac51e422e5e3",
+    "sport": "soccer_epl",
+    "name": "Arsenal",
+    "match": "Arsenal vs Ipswich Town",
+    "odds": 1.17,
+    "prob": 0.834237149643804,
+    "book": "Unibet (SE)",
+    "status": "pending"
+   },
+   {
+    "day": "2027-01-02",
+    "time": "02.01 22:00",
+    "id": "4702c08839779282168d2aa43c5574e3",
+    "sport": "soccer_spain_la_liga",
+    "name": "Barcelona",
+    "match": "Espanyol vs Barcelona",
+    "odds": 1.21,
+    "prob": 0.804400750418426,
+    "book": "1xBet",
+    "status": "pending"
+   },
+   {
+    "day": "2027-01-02",
+    "time": "02.01 19:00",
+    "id": "548e3a827dcbe0ca258fc8b87c6cf651",
+    "sport": "soccer_italy_serie_a",
+    "name": "AS Roma",
+    "match": "AS Roma vs Frosinone",
+    "odds": 1.44,
+    "prob": 0.6750966916925519,
+    "book": "1xBet",
+    "status": "pending"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "cota 2.00 formă",
+  "odds": 2.04,
+  "status": "pending",
+  "legs": [
+   {
+    "day": "2027-01-02",
+    "time": "02.01 17:00",
+    "id": "b8a1f873d3951ef7d81eac51e422e5e3",
+    "sport": "soccer_epl",
+    "name": "Arsenal",
+    "match": "Arsenal vs Ipswich Town",
+    "odds": 1.17,
+    "prob": 0.868237149643804,
+    "book": "Unibet (SE)",
+    "status": "pending",
+    "adj": 0.034
+   },
+   {
+    "day": "2027-01-02",
+    "time": "02.01 22:00",
+    "id": "4702c08839779282168d2aa43c5574e3",
+    "sport": "soccer_spain_la_liga",
+    "name": "Barcelona",
+    "match": "Espanyol vs Barcelona",
+    "odds": 1.21,
+    "prob": 0.845400750418426,
+    "book": "1xBet",
+    "status": "pending",
+    "adj": 0.040999999999999995
+   },
+   {
+    "day": "2027-01-02",
+    "time": "02.01 19:00",
+    "id": "548e3a827dcbe0ca258fc8b87c6cf651",
+    "sport": "soccer_italy_serie_a",
+    "name": "AS Roma",
+    "match": "AS Roma vs Frosinone",
+    "odds": 1.44,
+    "prob": 0.671596691692552,
+    "book": "1xBet",
+    "status": "pending",
+    "adj": -0.003500000000000001
+   }
+  ]
  }
 ]
